@@ -1,0 +1,17 @@
+# Bỏ qua hai thư mục xử lý
+ShopeeVy/CanXuLy/
+ShopeeVy/DAXULY/
+
+# Bỏ qua file video và tạm
+*.mp4
+*.avi
+*.mov
+*.temp
+
+# Bỏ qua thư mục tạm Python
+__pycache__/
+*.pyc
+
+# Bỏ qua thư mục môi trường ảo
+venv/
+.env/
